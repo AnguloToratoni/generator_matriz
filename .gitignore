@@ -1,0 +1,31 @@
+# Entornos Virtuales
+# Ignora la carpeta del entorno virtual para no subirla al repositorio.
+# ¡Este es el paso más importante!
+matriz/
+venv/
+.venv/
+env/
+.env
+
+# Archivos de caché y bytecode de Python
+# Estos archivos se generan automáticamente al ejecutar tu código.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Carpetas de configuración de editores e IDEs
+# Para mantener las configuraciones personales fuera del proyecto.
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de dependencias y builds (útil para proyectos más grandes)
+dist/
+build/
+*.egg-info/
